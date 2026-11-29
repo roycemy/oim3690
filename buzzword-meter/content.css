@@ -1,0 +1,10 @@
+#buzzword-meter-banner {
+  position: sticky;
+  top: 0;
+  z-index: 99999;
+  padding: 10px 16px;
+  background: #fff3cd;
+  color: #111;
+  border-bottom: 2px solid #111;
+  font: 600 14px/1.4 system-ui, sans-serif;
+}
