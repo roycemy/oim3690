@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Buzzword Meter",
+  "version": "1.0",
+  "description": "Counts buzzwords on job postings, and explains selected text with Ask AI.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://oim3690-vert.vercel.app/*"],
+  "action": { "default_popup": "popup.html", "default_title": "Explain selected text" },
+  "content_scripts": [
+    {
+      "matches": ["https://jobs.lever.co/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
