@@ -27,6 +27,8 @@ Class: OIM3690-01, Tuesday and Thursday, 3:00 PM to 4:30 PM ET, Gerber Hall 102.
 - [Fetch Something Fun](fetch-fun.html)
 - [Ask AI](https://oim3690-vert.vercel.app/ai-chat.html) — calls `api/ask.js`, so it only works on the Vercel deployment, not GitHub Pages
 
+- [Buzzword Meter](buzzword-meter/) — a Chrome extension that counts buzzwords on jobs.lever.co postings, with a popup that asks my Ask AI function to explain selected text
+
 ## Mini Project 1
 
 [Blackbox](https://github.com/roycemy/blackbox-agent-trust) — a trust layer for personal AI agents, built for Yash. [View the live site](https://roycemy.github.io/blackbox-agent-trust/).
@@ -38,6 +40,10 @@ Class: OIM3690-01, Tuesday and Thursday, 3:00 PM to 4:30 PM ET, Gerber Hall 102.
 ## Mini Project 3
 
 [AI Firewall](https://github.com/roycemy/ai-data-leak-firewall) — the Mini Project 2 tool, extended with a password breach check that calls Have I Been Pwned's Pwned Passwords range API (only the first 5 characters of the SHA-1 hash leave the browser). MP2 is saved at the tag `mp2-final`. [View the live site](https://roycemy.github.io/ai-data-leak-firewall/).
+
+## Mini Project 4
+
+[Context Puller](https://github.com/roycemy/context-puller) — a Chrome extension that adds a "Pull context" button on claude.ai and chatgpt.com. It summarizes the open chat through my Ask AI backend on Vercel and copies a short block to paste into a different AI. [Install page](https://roycemy.github.io/context-puller/).
 
 ## Weekly notes
 
@@ -51,5 +57,6 @@ Class: OIM3690-01, Tuesday and Thursday, 3:00 PM to 4:30 PM ET, Gerber Hall 102.
 - [Week 8](logs/wk08.md)
 - [Week 9](logs/wk09.md)
 - [Week 10](logs/wk10.md)
+- [Week 11](logs/wk11.md)
 
 Personal site: [https://roycemy.github.io](https://roycemy.github.io)
